@@ -4,6 +4,7 @@
 * POST /dashboard
 * GET /hosts/overall
 * GET /hosts/groups
+* GET /hosts/groups/service-number-by-state
 * GET /hosts/:id/trend
 
 ## GET /dashboard
@@ -41,7 +42,8 @@ updates user's dashboard configuration
 ## GET /hosts/groups
 그룹의 정보 반환  
 그룹 이름, 속한 호스트들 (host_object_id) 반환  
-아무 파라미터가 없으면 전체 그룹
+아무 파라미터가 없으면 전체 그룹  
+'호스트 트렌드' 위젯이 사용
 ### parameter
 | name | description | example |
 |---|---|---|
@@ -55,8 +57,23 @@ updates user's dashboard configuration
       "189": {"members": [4, 190, 193, 200], "alias": "WaffleStudio",},
     }
 
+## GET /hosts/groups/service-number-by-state
+그룹 별 호스트에 속한 서비스들의 상태  
+'그룹별 서비스 현황' 위젯이 사용
+### parameter
+None
+### return value (type)
+#### example
+    {
+      "185": {"alias": "All Servers", "Ok": 23, "Warning": 1, "Critical": 1, "Unknown": 0},
+      "187": {"alias": "HTTP Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
+      "188": {"alias": "SSH Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
+      "189": {"alias": "WaffleStudio", "Ok": 12, "Warning": 0, "Critical": 1, "Unknown": 0},
+    }
+
 ## GET /hosts/:id/trend
 호스트 별 트렌드를 가져온다
+'호스트 트렌드' 위젯이 사용
 ### parameter
 | name | description | example |
 |---|---|---|
