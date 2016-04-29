@@ -4,7 +4,7 @@
 * POST /dashboard
 * GET /hosts/overall
 * GET /hosts/groups
-* GET /hosts/:id/services/trend
+* GET /hosts/:id/trend
 
 ## GET /dashboard
 shows dashboard page
