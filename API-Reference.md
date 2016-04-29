@@ -2,8 +2,9 @@
 ## Summary
 * GET /dashboard
 * POST /dashboard
-* GET /hosts/status/all
-* GET /hostgroups
+* GET /hosts/overall
+* GET /hosts/groups
+* GET /hosts/:id/services/trend
 
 ## GET /dashboard
 shows dashboard page
@@ -23,7 +24,7 @@ updates user's dashboard configuration
 |---|---|---|
 | result | return a save result (`true`/`false`) | `true` |
 
-## GET /hosts/status/all
+## GET /hosts/overall
 전체적인 호스트 정보 반환  
 등록된 호스트 개수, 상태가 up인 호스트 개수, warning을 포함한 호스트 개수, critical을 포함한 호스트 개수
 '전체 호스트 상태' 위젯이 사용
@@ -37,7 +38,7 @@ updates user's dashboard configuration
       "critical": 8
     }
 
-## GET /hostgroups
+## GET /hosts/groups
 그룹의 정보 반환  
 그룹 이름, 속한 호스트들 (host_object_id) 반환  
 아무 파라미터가 없으면 전체 그룹
@@ -54,17 +55,19 @@ updates user's dashboard configuration
       "189": {"members": [4, 190, 193, 200], "alias": "WaffleStudio",},
     }
 
-## Method URL
-brief
+## GET /hosts/:id/trend
+호스트 별 트렌드를 가져온다
 ### parameter
 | name | description | example |
 |---|---|---|
-| | | |
+| host_id | 호스트 오브젝트 아이디 | |
 ### return value (type)
-| name | description | example |
-|---|---|---|
-| | | |
-or
 #### example
+    {
+      trends: [
+        {"state": 0, "time": "2016-04-29 03:04:49"},
+        {"state": 1, "time": "2016-04-30 04:02:49"}, 
+        ...(시간 역순으로 정렬된 상태) ],
+    }
 
 ... WIP
