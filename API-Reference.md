@@ -26,7 +26,7 @@ updates user's dashboard configuration
 전체적인 호스트 정보 반환  
 '전체 호스트 상태' 위젯이 사용
 ### parameter
-### return value
+### return value (json)
 #### example
     {
       "all": 100,
@@ -42,6 +42,10 @@ brief
 |---|---|---|
 | | | |
 ### return value (type)
+| name | description | example |
+|---|---|---|
+| | | |
+or
 #### example
 
 ... WIP
