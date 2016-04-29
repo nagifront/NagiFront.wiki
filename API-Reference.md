@@ -2,7 +2,7 @@
 ## Summary
 * GET /dashboard
 * POST /dashboard
-* GET /hosts/status/now
+* GET /hosts/status/all
 
 ## GET /dashboard
 shows dashboard page
@@ -22,16 +22,17 @@ updates user's dashboard configuration
 |---|---|---|
 | result | return a save result (`true`/`false`) | `true` |
 
-## GET /hosts/status/now
-전체적인 호스트 정보 반환 
+## GET /hosts/status/all
+전체적인 호스트 정보 반환  
+'전체 호스트 상태' 위젯이 사용
 ### parameter
-| name | description | example |
-|---|---|---|
-| host_group_id | 호스트 그룹 아이디 | `189` |
 ### return value
 #### example
     {
-      "189"
+      "all": 100,
+      "up": "75",
+      "warning": 15,
+      "critical": 8
     }
 
 ## Method URL
