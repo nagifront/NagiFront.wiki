@@ -24,6 +24,7 @@ updates user's dashboard configuration
 
 ## GET /hosts/status/all
 전체적인 호스트 정보 반환  
+등록된 호스트 개수, 상태가 up인 호스트 개수, warning을 포함한 호스트 개수, critical을 포함한 호스트 개수
 '전체 호스트 상태' 위젯이 사용
 ### parameter
 ### return value (json)
@@ -33,6 +34,23 @@ updates user's dashboard configuration
       "up": "75",
       "warning": 15,
       "critical": 8
+    }
+
+## GET /hostgroups/status/
+그룹의 정보 반환
+그룹 이름, 속한 호스트들 (host_object_id) 반환  
+아무 파라미터가 없으면 전체 그룹
+### parameter
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+### return value (json)
+#### example
+    {
+      "185": {"members": [1, 2, 4, 190, 192, 193, 200], "alias": "All Servers",},
+      "187": {"members": [1], "alias": "HTTP Servers",},
+      "188": {"members": [1], "alias": "SSH Servers",},
+      "189": {"members": [4, 190, 193, 200], "alias": "WaffleStudio",},
     }
 
 ## Method URL
