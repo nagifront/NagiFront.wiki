@@ -1,4 +1,9 @@
 # Provided URLs
+## Summary
+* GET /dashboard
+* POST /dashboard
+* GET /hosts/status/now
+
 ## GET /dashboard
 shows dashboard page
 ### parameter
@@ -17,7 +22,7 @@ updates user's dashboard configuration
 |---|---|---|
 | result | return a save result (`true`/`false`) | `true` |
 
-## GET /hosts
+## GET /hosts/status/now
 전체적인 호스트 정보 반환 
 ### parameter
 | name | description | example |
@@ -29,10 +34,13 @@ updates user's dashboard configuration
       "189"
     }
 
-## /hosts/:id
-## /statistics
-## /configs
-## /users
-## /alerts
+## Method URL
+brief
+### parameter
+| name | description | example |
+|---|---|---|
+| | | |
+### return value (type)
+#### example
 
 ... WIP
