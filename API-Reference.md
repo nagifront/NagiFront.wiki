@@ -37,7 +37,7 @@ updates user's dashboard configuration
     }
 
 ## GET /hostgroups/status/
-그룹의 정보 반환
+그룹의 정보 반환  
 그룹 이름, 속한 호스트들 (host_object_id) 반환  
 아무 파라미터가 없으면 전체 그룹
 ### parameter
