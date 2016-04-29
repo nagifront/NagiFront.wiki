@@ -70,4 +70,17 @@ updates user's dashboard configuration
         ...(시간 역순으로 정렬된 상태) ],
     }
 
+## Method URL
+brief
+### parameter
+| name | description | example |
+|---|---|---|
+| | | |
+### return value (type)
+| name | description | example |
+|---|---|---|
+| | | |
+or
+#### example
+
 ... WIP
