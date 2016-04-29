@@ -3,6 +3,7 @@
 * GET /dashboard
 * POST /dashboard
 * GET /hosts/status/all
+* GET /hostgroups
 
 ## GET /dashboard
 shows dashboard page
@@ -36,7 +37,7 @@ updates user's dashboard configuration
       "critical": 8
     }
 
-## GET /hostgroups/status/
+## GET /hostgroups
 그룹의 정보 반환  
 그룹 이름, 속한 호스트들 (host_object_id) 반환  
 아무 파라미터가 없으면 전체 그룹
