@@ -33,8 +33,8 @@ Tries to login with given id and password
 ### parameter
 | name | description | example |
 |---|---|---|
-| id | Provided user name | 'myrmidon' |
-| password | Provided user password | '11111' |
+| id | Provided user name | `myrmidon` |
+| password | Provided user password | `11111` |
  
 ### return value (json)
 | name | description | example |
