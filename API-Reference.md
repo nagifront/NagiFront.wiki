@@ -6,6 +6,8 @@
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/:id/trend
+* GET /hosts/status
+* GET /hosts/parent-information
 
 ## GET /dashboard
 shows dashboard page
@@ -85,6 +87,33 @@ None
         {"state": 0, "time": "2016-04-29 03:04:49"},
         {"state": 1, "time": "2016-04-30 04:02:49"}, 
         ...(시간 역순으로 정렬된 상태) ],
+    }
+
+## GET /hosts/status
+호스트의 상태를 반환  
+없으면 전체 반환
+### parameter
+| name | description | example |
+|---|---|---|
+| host_id | 호스트 오브젝트 아이디 | `193` |
+### return value (json)
+#### example
+    {
+      hosts: [
+        { 호스트 정보 }, 
+      ]
+    }
+
+## GET /hosts/parent-information
+호스트의 부모 호스트 정보를 반환  
+호스트_오브젝트_아이디 - 부모_호스트_오브젝트_아이디
+### parameter
+None
+### return value (json)
+#### example
+    {
+      { "host_id": 193, "parent_id": 190 },
+      { "host_id": 200, "parent_id": 190 },
     }
 
 ## Method URL
