@@ -2,6 +2,7 @@
 ## Summary
 * GET /dashboard
 * POST /dashboard
+* POST /login
 * GET /hosts/overall
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
@@ -26,6 +27,20 @@ updates user's dashboard configuration
 | name | description | example |
 |---|---|---|
 | result | return a save result (`true`/`false`) | `true` |
+
+## POST /login
+Tries to login with given id and password
+### parameter
+| name | description | example |
+|---|---|---|
+| id | Provided user name | 'myrmidon' |
+| password | Provided user password | '11111' |
+ 
+### return value (json)
+| name | description | example |
+|---|---|---|
+| result | Boolean value representing login result | `true` |
+| message | Additional message describing the reason why login has failed. | "Username or password is invalid" |
 
 ## GET /hosts/overall
 전체적인 호스트 정보 반환  
