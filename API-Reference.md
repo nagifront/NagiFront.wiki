@@ -40,7 +40,7 @@ Tries to login with given id and password
 | name | description | example |
 |---|---|---|
 | result | Boolean value representing login result | `true` |
-| message | Additional message describing the reason why login has failed. | "Username or password is invalid" |
+| message | Additional message describing the reason why login has failed. | `"Username or password is invalid"` |
 
 ## GET /hosts/overall
 전체적인 호스트 정보 반환  
