@@ -6,6 +6,7 @@
 * GET /hosts/overall
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
+* GET /hosts/groups/hosts-state
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/parent-information
@@ -94,6 +95,19 @@ None
       "187": {"alias": "HTTP Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
       "188": {"alias": "SSH Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
       "189": {"alias": "WaffleStudio", "Ok": 12, "Warning": 0, "Critical": 1, "Unknown": 0},
+    }
+
+## GET /hosts/groups/hosts-state
+그룹 별 호스트의 상태 별 개수    
+'호스트 현황' 위젯이 사용
+### parameter
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+### return value (json)
+#### example
+    {
+      "189": { "alias": "WaffleStudio", "Up": 4, "Unreachable": 0, "Down": 0, "Unknown": 0, }
     }
 
 ## GET /hosts/:id/trend
