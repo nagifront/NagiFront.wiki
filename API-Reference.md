@@ -81,12 +81,17 @@ None
 |---|---|---|
 | host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
 ### return value (json)
+| name | description | example |
+|---|---|---|
+| host_group_id | 이 호스트 그룹의 오브젝트 아이디 | `189` |
+| member | 이 호스트 그룹에 속한 호스트의 오브젝트 아이디 리스트 | `[4, 190, 193, 200]` |
+| alias | 이 호스트 그룹의 이름 | `"WaffleStudio"` |
 #### example
     {
-      "185": {"members": [1, 2, 4, 190, 192, 193, 200], "alias": "All Servers",},
-      "187": {"members": [1], "alias": "HTTP Servers",},
-      "188": {"members": [1], "alias": "SSH Servers",},
-      "189": {"members": [4, 190, 193, 200], "alias": "WaffleStudio",},
+      "185": {"members": [1, 2, 4, 190, 192, 193, 200], "alias": "All Servers" },
+      "187": {"members": [1], "alias": "HTTP Servers" },
+      "188": {"members": [1], "alias": "SSH Servers" },
+      "189": {"members": [4, 190, 193, 200], "alias": "WaffleStudio" }
     }
 
 ## GET /hosts/groups/service-number-by-state
@@ -97,7 +102,7 @@ None
 ### return value (json)
 | name | description | example |
 |---|---|---|
-| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `187` |
 | alias | 이 호스트 그룹의 이름 | `"HTTP Servers"` |
 | Ok | 이 호스트 그룹의 Ok 상태인 서비스 수 | `7` |
 | Warning | 이 호스트 그룹의 Warning 상태인 서비스 수 | `0` |
@@ -106,7 +111,7 @@ None
 #### example
     {
       "185": {"alias": "All Servers", "Ok": 23, "Warning": 1, "Critical": 1, "Unknown": 0},
-      "187": {"alias": "HTTP Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
+      "187": {"alias": "HTTP Servers", "Ok": 7, "Warning": 0, "Critical": 1, "Unknown": 0},
       "188": {"alias": "SSH Servers", "Ok": 7, "Warning": 0, "Critical": 0, "Unknown": 0},
       "189": {"alias": "WaffleStudio", "Ok": 12, "Warning": 0, "Critical": 1, "Unknown": 0},
     }
@@ -119,9 +124,16 @@ None
 |---|---|---|
 | host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
 ### return value (json)
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+| alias | 호스트 그룹의 이름 | `WaffleStudio` |
+| Up | 호스트 그룹에 속한 호스트 중 Up 상태인 호스트의 수 | `4` |
+| Down | 호스트 그룹에 속한 호스트 중 Down 상태인 호스트의 수 | `0` |
+| Unreachable | 호스트 그룹에 속한 호스트 중 Unreachable 상태인 호스트의 수 | `0` |
 #### example
     {
-      "189": { "alias": "WaffleStudio", "Up": 4, "Unreachable": 0, "Down": 0, "Unknown": 0, }
+      "189": { "alias": "WaffleStudio", "Up": 4, "Down": 0, "Unreachable": 0 }
     }
 
 ## GET /hosts/groups/trouble-trend
@@ -191,8 +203,8 @@ None
 #### example
     {
       trends: [
-        {"state": 0, "time": "2016-04-29 03:04:49"},
-        {"state": 1, "time": "2016-04-30 04:02:49"}, 
+        {"state": 0, "end_time": "2016-04-28T21:24:49Z", "is_raw_check": 0},
+        {"state": 1, "end_time": "2016-04-28T21:24:49Z", "is_raw_check": 0}, 
         ...(시간 역순으로 정렬된 상태) ],
     }
 
@@ -205,10 +217,16 @@ None
 |---|---|---|
 | host_id | 호스트 오브젝트 아이디 | `193` |
 ### return value (json)
+| name | description | example |
+|---|---|---|
+| hosts | 모든 호스트의 정보들이 담긴 리스트 | `[{"event_handler_enabled": 1, ... , "no_more_notifications": 0}, ...]` 
 #### example
     {
       hosts: [
-        { 호스트 정보 }, 
+        { 호스트 정보 1 },
+        { 호스트 정보 2 },
+        ... 
+        { 호스트 정보 n },
       ]
     }
 
