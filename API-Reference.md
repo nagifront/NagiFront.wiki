@@ -118,7 +118,8 @@ None
 
 ## GET /hosts/groups/hosts-state
 그룹 별 호스트의 상태 별 개수    
-'호스트 현황' 위젯이 사용
+'호스트 현황' 위젯이 사용  
+'호스트 목록' 위젯이 사용
 ### parameter
 | name | description | example |
 |---|---|---|
