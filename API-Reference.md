@@ -13,6 +13,7 @@
 * GET /hosts/parent-information
 * GET /hosts/state-change
 * GET /hosts/dependency
+* GET /configuration/scheduled-downtime
 
 ## GET /dashboard
 shows dashboard page
@@ -221,6 +222,19 @@ None
         { "parent_host_object_id": 190, "host_object_id": 193, "alias": "와플스튜디오 초코" },
         { "parent_host_object_id": 190, "host_object_id": 200, "alias": "와플스튜디오 개발 서버" },
       ],
+    }
+
+## GET /configuration/scheduled-downtime
+다운타임 스케쥴을 start time이 현재와 가까운 순서대로 보내준다  
+'다운타임 스케쥴' 위젯이 사용
+### parameter
+None
+### return value (type)
+#### example
+    {
+      "scheduled_downtime": [
+        { "author_name": , "entry_time": , "comment_data": , "scheduled_start_time": , "scheduled_end_time": , "host_name": ,},
+      ]
     }
 
 ## Method URL
