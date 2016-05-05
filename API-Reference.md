@@ -12,6 +12,7 @@
 * GET /hosts/status
 * GET /hosts/parent-information
 * GET /hosts/state-change
+* GET /hosts/dependency
 
 ## GET /dashboard
 shows dashboard page
@@ -163,7 +164,8 @@ None
 
 ## GET /hosts/status
 호스트의 상태를 반환  
-없으면 전체 반환
+없으면 전체 반환  
+'맵' 위젯이 사용
 ### parameter
 | name | description | example |
 |---|---|---|
@@ -205,6 +207,20 @@ None
         { "alias": "localhost", "state": 0, "last_state_change": "2016-03-12 19:52:22" },
         { "alias": "레브레", "state": 0, "last_state_change": "1970-01-01 09:00:00" },
       ]
+    }
+
+## GET /hosts/dependency
+호스트 부모 자식 관계 반환  
+'맵' 위젯이 사용
+### parameter
+None
+### return value (json)
+#### example
+    {
+      "host_dependency": [
+        { "parent_host_object_id": 190, "host_object_id": 193, "alias": "와플스튜디오 초코" },
+        { "parent_host_object_id": 190, "host_object_id": 200, "alias": "와플스튜디오 개발 서버" },
+      ],
     }
 
 ## Method URL
