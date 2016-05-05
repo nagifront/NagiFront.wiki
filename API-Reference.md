@@ -9,6 +9,7 @@
 * GET /hosts/groups/hosts-state
 * GET /hosts/groups/trouble-trend
 * GET /hosts/groups/trouble-hosts
+* GET /hosts/groups/check-schedules
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/parent-information
@@ -161,6 +162,21 @@ None
       ]
     }
 
+## GET /hosts/groups/check-schedules
+호스트 그룹 (없으면 전체)의 서비스들의 체크 스케줄을 반환  
+'체크 스케쥴' 위젯이 사용
+### parameter
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+### return value (type)
+#### example
+    {
+      "check_schedules": [
+         { "host_name": "와플스튜디오 초코", "service_name": "Total Process", "next_check_time": "2016-05-05 21:54:20", "last_check_time": "2016-05-05 21:52:20" },
+         ... (next check time 오름차순 순서로)
+      ]
+    }
 ## GET /hosts/:id/trend
 호스트 별 트렌드를 가져온다
 '호스트 트렌드' 위젯이 사용
