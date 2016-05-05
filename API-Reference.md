@@ -16,6 +16,7 @@
 * GET /hosts/state-change
 * GET /hosts/dependency
 * GET /configuration/scheduled-downtime
+* GET /configuration/comments
 
 ## GET /dashboard
 shows dashboard page
@@ -268,6 +269,19 @@ None
       "scheduled_downtime": [
         { "author_name": , "entry_time": , "comment_data": , "scheduled_start_time": , "scheduled_end_time": , "host_name": ,},
       ]
+    }
+
+## GET /configuration/comments
+코멘트 정보를 가져온다
+'코멘트 현황' 위젯이 사용
+### parameter
+None
+### return value (type)
+#### example
+    {
+      "comments": [
+        { "host_name": , "contents": , "time": , "author": , },
+      ], 
     }
 
 ## Method URL
