@@ -52,8 +52,8 @@ Tries to login with given id and password
 |---|---|---|
 | all | The number of hosts being monitored. | `100` |
 | up | The number of hosts in 'up' state. | `75` |
-| warning | The number of hosts which have at least one service in 'warning' state, and no 'critical'/'unknown' state. | `15` |
-| critical | The number of hosts which have at least one service in 'critical' state, and no 'unknown' state. | `8` |
+| warning | The number of hosts which have at least one service in 'warning' state, and no 'critical' state. | `15` |
+| critical | The number of hosts which have at least one service in 'critical' state. | `8` |
 
 #### example
     {
