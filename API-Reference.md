@@ -7,6 +7,7 @@
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/groups/hosts-state
+* GET /hosts/groups/troubles ?
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/parent-information
@@ -88,7 +89,7 @@ None
 '그룹별 서비스 현황' 위젯이 사용
 ### parameter
 None
-### return value (type)
+### return value (json)
 #### example
     {
       "185": {"alias": "All Servers", "Ok": 23, "Warning": 1, "Critical": 1, "Unknown": 0},
@@ -110,6 +111,28 @@ None
       "189": { "alias": "WaffleStudio", "Up": 4, "Unreachable": 0, "Down": 0, "Unknown": 0, }
     }
 
+## GET /hosts/groups/troubles ?
+문제 발생 개수를 시간대 별로 보여준다  
+'문제 발생 트렌드' 위젯이 사용
+### parameter
+| name | description | example |
+|---|---|---|
+| time-scale | 과거 얼만큼을 볼 지 보내준다 | `week`, `day` |
+### return value (json)
+#### example
+    {
+      "time-scale": "week",
+      "time": {
+        "2016-04-29": { "Ok": 1440, "Warning": 0, "Critical": 0 },
+        "2016-04-30": { "Ok": 1440, "Warning": 0, "Critical": 0 },
+        "2016-05-01": { "Ok": 1440, "Warning": 0, "Critical": 0 },
+        "2016-05-02": { "Ok": 1440, "Warning": 0, "Critical": 0 },
+        "2016-05-03": { "Ok": 1377, "Warning": 69, "Critical": 2 },
+        "2016-05-04": { "Ok": 1233, "Warning": 207, "Critical": 0 },
+        "2016-05-05": { "Ok": 1440, "Warning": 0, "Critical": 0 },
+      },
+    }
+
 ## GET /hosts/:id/trend
 호스트 별 트렌드를 가져온다
 '호스트 트렌드' 위젯이 사용
@@ -117,7 +140,7 @@ None
 | name | description | example |
 |---|---|---|
 | host_id | 호스트 오브젝트 아이디 | |
-### return value (type)
+### return value (json)
 #### example
     {
       trends: [
