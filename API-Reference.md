@@ -47,6 +47,7 @@ Tries to login with given id and password
 등록된 호스트 개수, 상태가 up인 호스트 개수, warning을 포함한 호스트 개수, critical을 포함한 호스트 개수
 '전체 호스트 상태' 위젯이 사용
 ### parameter
+None
 ### return value (json)
 | name | description | example |
 |---|---|---|
