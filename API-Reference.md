@@ -12,9 +12,8 @@
 * GET /hosts/groups/check-schedules
 * GET /hosts/:id/trend
 * GET /hosts/status
-* GET /hosts/parent-information
 * GET /hosts/state-change
-* GET /hosts/dependency
+* GET /hosts/parent-information
 * GET /configuration/scheduled-downtime
 * GET /configuration/comments
 
@@ -213,18 +212,6 @@ None
       ]
     }
 
-## GET /hosts/parent-information
-호스트의 부모 호스트 정보를 반환  
-호스트_오브젝트_아이디 - 부모_호스트_오브젝트_아이디
-### parameter
-None
-### return value (json)
-#### example
-    {
-      { "host_id": 193, "parent_id": 190 },
-      { "host_id": 200, "parent_id": 190 },
-    }
-
 ## GET /hosts/state-change
 전체 호스트의 스테이트 변화 로그를 보내준다  
 '호스트 상태 변화' 위젯이 사용
@@ -244,7 +231,7 @@ None
       ]
     }
 
-## GET /hosts/dependency
+## GET /hosts/parent-information
 호스트 부모 자식 관계 반환  
 '맵' 위젯이 사용
 ### parameter
