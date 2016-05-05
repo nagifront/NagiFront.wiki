@@ -90,6 +90,14 @@ None
 ### parameter
 None
 ### return value (json)
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+| alias | 이 호스트 그룹의 이름 | `"HTTP Servers"` |
+| Ok | 이 호스트 그룹의 Ok 상태인 서비스 수 | `7` |
+| Warning | 이 호스트 그룹의 Warning 상태인 서비스 수 | `0` |
+| Critical | 이 호스트 그룹의 Critical 상태인 서비스 수 | `1` |
+| Unknown | 이 호스트 그룹의 Unknown 상태인 서비스 수 | `0` |
 #### example
     {
       "185": {"alias": "All Servers", "Ok": 23, "Warning": 1, "Critical": 1, "Unknown": 0},
@@ -141,6 +149,9 @@ None
 |---|---|---|
 | host_id | 호스트 오브젝트 아이디 | |
 ### return value (json)
+| name | description | example |
+|---|---|---|
+| trends | state가 변화하는 순간의 시간, state, 체크 방식을 담은 리스트 | `[{"end_time": "2016-04-28T21:24:49Z", "is_raw_check": 0, "state": 0}]` |
 #### example
     {
       trends: [
