@@ -11,6 +11,7 @@
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/parent-information
+* GET /hosts/state-change
 
 ## GET /dashboard
 shows dashboard page
@@ -185,6 +186,25 @@ None
     {
       { "host_id": 193, "parent_id": 190 },
       { "host_id": 200, "parent_id": 190 },
+    }
+
+## GET /hosts/state-change
+전체 호스트의 스테이트 변화 로그를 보내준다  
+'호스트 상태 변화' 위젯이 사용
+### parameter
+None
+### return value (type)
+#### example
+    {
+      "hosts": [
+        { "alias": "와플스튜디오 개발 서버", "state": 0, "last_state_change": "2016-05-03 22:57:39" },
+        { "alias": "와플스튜디오 와이파이", "state": 0, "last_state_change": "2016-05-03 20:58:49" },
+        { "alias": "와플스튜디오 초코", "state": 0, "last_state_change": "2016-05-03 20:58:39" },
+        { "alias": "uriel", "state": 0, "last_state_change": "2016-05-03 20:58:09" },
+        { "alias": "WaffleStudio Linode Server", "state": 0, "last_state_change": "2016-04-28 20:06:59" },
+        { "alias": "localhost", "state": 0, "last_state_change": "2016-03-12 19:52:22" },
+        { "alias": "레브레", "state": 0, "last_state_change": "1970-01-01 09:00:00" },
+      ]
     }
 
 ## Method URL
