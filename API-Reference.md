@@ -7,7 +7,8 @@
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/groups/hosts-state
-* GET /hosts/groups/troubles ?
+* GET /hosts/groups/trouble-trend
+* GET /hosts/groups/trouble-hosts
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/parent-information
@@ -122,12 +123,13 @@ None
       "189": { "alias": "WaffleStudio", "Up": 4, "Unreachable": 0, "Down": 0, "Unknown": 0, }
     }
 
-## GET /hosts/groups/troubles ?
+## GET /hosts/groups/trouble-trend
 문제 발생 개수를 시간대 별로 보여준다  
 '문제 발생 트렌드' 위젯이 사용
 ### parameter
 | name | description | example |
 |---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
 | time-scale | 과거 얼만큼을 볼 지 보내준다 | `week`, `day` |
 ### return value (json)
 #### example
@@ -142,6 +144,21 @@ None
         "2016-05-04": { "Ok": 1233, "Warning": 207, "Critical": 0 },
         "2016-05-05": { "Ok": 1440, "Warning": 0, "Critical": 0 },
       },
+    }
+
+## GET /hosts/groups/trouble-hosts
+그룹 별로 (없으면 전체) 최근에 서비스에서 문제가 발생한 호스트와 문제 발생 시각을 최신순으로 보내준다.  
+'문제 발생 호스트' 위젯 사용
+### parameter
+| name | description | example |
+|---|---|---|
+| host_group_id | 호스트 그룹 오브젝트 아이디 | `189` |
+### return value (type)
+#### example
+    {
+      "trouble_hosts": [
+        { "host_name": "WaffleStudio", "service_name": "Mem Load", "state": 2, "time": "2016-05-05 21:47:13" },
+      ]
     }
 
 ## GET /hosts/:id/trend
