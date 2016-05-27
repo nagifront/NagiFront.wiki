@@ -240,13 +240,13 @@ None
 #### example
     {
       "hosts": [
-        { "alias": "와플스튜디오 개발 서버", "state": 0, "last_state_change": "2016-05-03 22:57:39" },
-        { "alias": "와플스튜디오 와이파이", "state": 0, "last_state_change": "2016-05-03 20:58:49" },
-        { "alias": "와플스튜디오 초코", "state": 0, "last_state_change": "2016-05-03 20:58:39" },
-        { "alias": "uriel", "state": 0, "last_state_change": "2016-05-03 20:58:09" },
-        { "alias": "WaffleStudio Linode Server", "state": 0, "last_state_change": "2016-04-28 20:06:59" },
-        { "alias": "localhost", "state": 0, "last_state_change": "2016-03-12 19:52:22" },
-        { "alias": "레브레", "state": 0, "last_state_change": "1970-01-01 09:00:00" },
+        { "alias": "와플스튜디오 개발 서버", "state": 0, "last_state_change": "2016-05-03T22:57:39Z" },
+        { "alias": "와플스튜디오 와이파이", "state": 0, "last_state_change": "2016-05-03T20:58:49Z" },
+        { "alias": "와플스튜디오 초코", "state": 0, "last_state_change": "2016-05-03T20:58:39Z" },
+        { "alias": "uriel", "state": 0, "last_state_change": "2016-05-03T20:58:09Z" },
+        { "alias": "WaffleStudio Linode Server", "state": 0, "last_state_change": "2016-04-28T20:06:59Z" },
+        { "alias": "localhost", "state": 0, "last_state_change": "2016-03-12T19:52:22Z" },
+        { "alias": "레브레", "state": 0, "last_state_change": "1970-01-01T09:00:00Z" },
       ]
     }
 
