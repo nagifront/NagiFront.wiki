@@ -273,7 +273,8 @@ None
 #### example
     {
       "scheduled_downtime": [
-        { "author_name": , "entry_time": , "comment_data": , "scheduled_start_time": , "scheduled_end_time": , "host_name": ,},
+        {"entry_time": "2016-05-03T20:58:49Z", "comment_data": "The General uses Shukuchi", "scheduled_start_time": "2016-05-03T21:58:49Z", "scheduled_end_time": "2016-05-03T22:58:49Z", "host_name": "uriel",},
+        ...
       ]
     }
 
