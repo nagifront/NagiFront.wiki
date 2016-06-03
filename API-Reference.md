@@ -261,6 +261,8 @@ None
       "host_dependency": [
         { "parent_host_object_id": 190, "host_object_id": 193, "alias": "와플스튜디오 초코" },
         { "parent_host_object_id": 190, "host_object_id": 200, "alias": "와플스튜디오 개발 서버" },
+        { "parent_host_object_id": null, "host_object_id": 190, "alias": "Waffle Wifi" },
+        ...
       ],
     }
 
@@ -274,7 +276,7 @@ None
 #### example
     {
       "scheduled_downtime": [
-        {"entry_time": "2016-05-03T20:58:49Z", "comment_data": "The General uses Shukuchi", "scheduled_start_time": "2016-05-03T21:58:49Z", "scheduled_end_time": "2016-05-03T22:58:49Z", "host_name": "uriel",},
+        { "entry_time": "2016-05-03T20:58:49Z", "comment_data": "The General uses Shukuchi", "scheduled_start_time": "2016-05-03T21:58:49Z", "scheduled_end_time": "2016-05-03T22:58:49Z", "host_name": "uriel",},
         ...
       ]
     }
@@ -289,7 +291,7 @@ None
 #### example
     {
         "comments": [
-            {"contents": "Notifications for ...", "time": "2016-06-03T14:14:00Z", "author": "(Nagios Process)", "host_name": "uriel"},
+          { "contents": "Notifications for ...", "time": "2016-06-03T14:14:00Z", "author": "(Nagios Process)", "host_name": "uriel"},
         ]
     }
 
