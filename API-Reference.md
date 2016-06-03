@@ -265,7 +265,7 @@ None
     }
 
 ## GET /configuration/scheduled-downtime
-다운타임 스케쥴을 start time이 현재와 가까운 순서대로 보내준다  
+다운타임 스케쥴을 start time이 빠른 순서대로 보내준다. (오름차순)
 '다운타임 스케쥴' 위젯이 사용
 ### parameter
 None
