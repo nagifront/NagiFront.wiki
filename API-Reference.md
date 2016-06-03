@@ -280,16 +280,17 @@ None
     }
 
 ## GET /configuration/comments
-코멘트 정보를 가져온다
+코멘트 정보를 최신 순서로 가져온다 (내림차순)
+
 '코멘트 현황' 위젯이 사용
 ### parameter
 None
 ### return value (type)
 #### example
     {
-      "comments": [
-        { "host_name": , "contents": , "time": , "author": , },
-      ], 
+        "comments": [
+            {"contents": "Notifications for ...", "time": "2016-06-03T14:14:00Z", "author": "(Nagios Process)", "host_name": "uriel"},
+        ]
     }
 
 ## Method URL
