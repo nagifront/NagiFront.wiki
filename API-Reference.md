@@ -72,11 +72,11 @@ None
       "critical": 8
     }
 
-## GET /hosts/services
-※ TODO
-호스트의 서비스들에 대한 정보를 받아온다.
-서비스 상태 정보는 NagiosServicestatus 테이블의 행(row)들로 이루어져 있다. 
-(예외적으로 display_name은 NagionsServices 테이블로부터 가져온다.) 
+## GET /hosts/services   
+※ TODO   
+호스트의 서비스들에 대한 정보를 받아온다.   
+서비스 상태 정보는 NagiosServicestatus 테이블의 행(row)들로 이루어져 있다.    
+(예외적으로 display_name은 NagionsServices 테이블로부터 가져온다.)    
 ### parameter
 | name | description | example |
 |---|---|---|
