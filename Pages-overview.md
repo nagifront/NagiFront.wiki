@@ -102,6 +102,14 @@ host commands: nagios에 있는 커맨드들
 ###위젯
 호스트 목록: 대쉬보드에 있는 것과 동일하나 호스트를 클릭하면 해당 호스트 검색으로 넘어간다.
 
+###Used API   
+- GET /hosts/services   
+  - 각 host별 state당 service 수를 갖고오기 위해 사용
+- GET /hosts/groups
+  - 한 group에 속해있는 member host들의 id를 갖고 오기 위해 사용
+  - host_group_id 파라미터를 안 주고 호출해서 전체 group들의 목록을 가져오는 데에도 사용 가능 (key만 list로 뽑아내면 된다)
+
+
 ## 통계보기
 ### 정적 자원
 어떤 페이지
