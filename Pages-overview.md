@@ -28,7 +28,7 @@ NagiFront 내에 필요한 페이지들과 그 페이지들에 들어가야 하�
 ## 로그인
 
 ## 대시보드
-![대쉬보드_디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
+![대쉬보드_디자인](https://trello-ㅁatachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
 ### 정적 자원
 페이지 뼈대, 위젯..?
 ### 동적 자원
