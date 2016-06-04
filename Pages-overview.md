@@ -28,7 +28,7 @@ NagiFront 내에 필요한 페이지들과 그 페이지들에 들어가야 하�
 ## 로그인
 
 ## 대시보드
-![대쉬보드_디자인](https://trello-ㅁatachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
+![대쉬보드_디자인](https://trello-atachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
 ### 정적 자원
 페이지 뼈대, 위젯..?
 ### 동적 자원
@@ -89,7 +89,7 @@ host status information: host status, status information, performance data 등 n
 host commands: nagios에 있는 커맨드들
 
 ## 호스트 보기
-![https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/4360e86528e04a85ebbb5e06c5cc8443/%ED%98%B8%EC%8A%A4%ED%8A%B8%EB%B3%B4%EA%B8%B0.jpg](호스트보기_디자인)
+![호스트 보기 디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/4360e86528e04a85ebbb5e06c5cc8443/%ED%98%B8%EC%8A%A4%ED%8A%B8%EB%B3%B4%EA%B8%B0.jpg)
 ###동작
 상단에 호스트 그룹 목록에서 호스트 그룹을 누르면 그 그룹에 속하는 호스트와 호스트 정보가 나온다.
 위젯(?)의 제목(group 1 같은거)을 누르면 호스트그룹을 검색 했을 때 뜨는 페이지로 넘어 갈 수 있다.
