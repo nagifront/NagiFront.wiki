@@ -28,7 +28,7 @@ NagiFront 내에 필요한 페이지들과 그 페이지들에 들어가야 하�
 ## 로그인
 
 ## 대시보드
-![대쉬보드_디자인](https://trello-atachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
+![대쉬보드_디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/5694da8e6cdfcfb4560f4cef870b6008/%EB%8C%80%EC%89%AC%EB%B3%B4%EB%93%9C.jpg)
 ### 정적 자원
 페이지 뼈대, 위젯..?
 ### 동적 자원
@@ -71,6 +71,7 @@ Contact 정보 변경 -> 자기 정보 변경 (Contact 추가 / 변경 모듈에
 (각각 할 건지, 저장버튼이 있는지)
 
 ## 호스트그룹 검색
+![호스트그룹 검색 디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/a12e5a3601aaf220714bd762630b205e/%ED%98%B8%EC%8A%A4%ED%8A%B8%EA%B7%B8%EB%A3%B9_%EA%B2%80%EC%83%89.jpg)
 ###동작
 그 호스트 그룹에 해당하는 정보를 가진 위젯이 뜬다. 
 그 위젯 위쪽에 있는 카테고리는 고정되어 변경할 수 없다. (아니면 아예 카테고리를 없애는 것도 괜찮을듯)
@@ -78,15 +79,44 @@ host status detail에서 호스트를 클릭해서 그 호스트를 검색했을
 ###위젯
 host status detail: host, last check, duration, status information을 보여준다. 디자인에는 있지만 select X
 host status total, 문제 발생 호스트 등 대쉬보드에서 볼 수 있는 위젯을 재활용한다. 그룹별로 볼 수 있던 위젯들 전부를 해당 그룹에 대해서 보여준다.
+###Used API   
+- GET /hosts/groups   
+  - alias와 group id 사이의 관계를 얻기 위해 사용
+- GET /hosts/groups/hosts-state
+  - host status total에 사용
+- GET /hosts/status
+  - host status detail에 사용
+  - host: 'alias', last check: 'last_check', status information: 'output'
+  - duration: 'last_check' - 'last_state_change'를 계산해서 적절히 출력
+- etc
+  - 각 widget 재활용 할 거니까 위젯 스스로 잘 API 써서 보여주도록 하면 될 듯
 
 ## 호스트 검색
 ###동작
 커맨드 위젯: 각 호스트 커맨드 아이콘을 눌러서 설정 가능
 ###위젯
 Service status Detail: service와 last check duration attempt status information에 대한 정보를 준다
-host comment: 해당하는 호스트에 대한 코멘트만.
-host status information: host status, status information, performance data 등 nagios의 host status information에 이는 정보를 그대로 보여준다.
+host comments: 해당하는 호스트에 대한 코멘트만.
+host status information: host status, status information, performance data 등 nagios의 host status information에 있는 정보를 그대로 보여준다.
 host commands: nagios에 있는 커맨드들
+###Used API   
+- GET /hosts/comments
+  - host comments에 사용
+  - 파라메터로 host_id를 넘겨줘서 해당하는 호스트에 대한 comment들을 모두 받아온다.
+- GET /hosts/services
+  - service status detail에 사용
+  - service: 'display_name', last check: 'last_check', status information: 'output'
+  - attempt: 'current_check_attempt' / 'max_check_attempts'
+  - duration: 'last_check' - 'last_state_change'를 계산해서 적절히 출력
+- GET /hosts/status
+  - host status inforamtion에 사용
+  - 파라메터로 host_id를 넘겨줘서 해당하는 호스트의 host status information에 있는 정보를 전부 가져온다.
+  - host status: 'current_state' (0: Up, 1: Down, 2: Unreachable)
+  - status inforamation: 'output', perfomance data: 'perfdata'
+  - 다른 정보에 대한 field명들은 NDOUtils_DB_Model.pdf 참고
+- etc
+  - 커맨드의 경우에는 어떻게 구현해야 할 지 모르겠음. 일단 보류?
+
 
 ## 호스트 보기
 ![호스트 보기 디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/4360e86528e04a85ebbb5e06c5cc8443/%ED%98%B8%EC%8A%A4%ED%8A%B8%EB%B3%B4%EA%B8%B0.jpg)
