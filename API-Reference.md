@@ -3,6 +3,7 @@
 * GET /dashboard
 * POST /dashboard
 * POST /login
+* GET /hosts
 * GET /hosts/overall
 * GET /hosts/services
 * GET /hosts/groups
@@ -253,14 +254,21 @@ None
 ### return value (json)
 | name | description | example |
 |---|---|---|
-| hosts | 모든 호스트의 정보들이 담긴 리스트 | `[{"event_handler_enabled": 1, ... , "no_more_notifications": 0}, ...]` 
+| hosts | 모든 호스트의 정보들이 담긴 리스트 | `[{"alias": "uriel", "event_handler_enabled": 1, ... , "no_more_notifications": 0}, ...]` 
 #### example
     {
       hosts: [
-        { 호스트 정보 1 },
-        { 호스트 정보 2 },
+        {
+          "alias": "uriel", 
+          "host_object_id": 2,
+          "current_state": 0, 
+          "output": "PING OK - Packet loss = 0%, RTA = 3.45 ms",
+          "current_check_attempt": 1,
+          "max_check_attempts": 4,
+          "last_state_change": "2016-04-28T21:24:49Z",
+          ...
+        },
         ... 
-        { 호스트 정보 n },
       ]
     }
 
