@@ -84,7 +84,7 @@ None
 ### return value (json)
 | name | description | example |
 |---|---|---|
-| services | 이 호스트의 체크되고 있는 서비스 상태 리스트  | `[{서비스 정보 1}, {서비스 정보 2}, ...] |
+| services | 이 호스트의 체크되고 있는 서비스 상태 리스트 (state 오름차순으로 정렬)  | `[{서비스 정보 1}, {서비스 정보 2}, ...]|
 | state_number | 이 호스트의 서비스들의 상태별 개수 | `{"Ok":10, "Warning":5, "Critical":2, "Unknown":3}` |
 #### example
     {
