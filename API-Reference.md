@@ -4,6 +4,7 @@
 * POST /dashboard
 * POST /login
 * GET /hosts/overall
+* GET /hosts/services
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/groups/hosts-state
@@ -69,6 +70,35 @@ None
       "up": 75,
       "warning": 15,
       "critical": 8
+    }
+
+## GET /hosts/groups
+
+### parameter
+| name | description | example |
+|---|---|---|
+| host_id | 호스트 오브젝트 아이디 | `189` |
+### return value (json)
+| name | description | example |
+|---|---|---|
+| services | 이 호스트의 체크되고 있는 서비스 상태 리스트  | `[{서비스 정보 1}, {서비스 정보 2}, ...] |
+| service_number_by_state | 이 호스트의 서비스들의 상태별 개수 | `{"Ok":10,"Warning":5, "Critical":2, "}` |
+#### example
+    {
+      "services": [
+        { 
+          "service_object_id": 5,
+          "current_state": 1,
+          "current_check_attempt": 1,
+          "max_check_attempts": 4,
+          "last_state_change": "2016-04-28T21:24:49Z",
+          "output": "OK - load average: 0.26, 0.33, 0.32",
+          "display_name": "Current Load",
+          ...
+        },
+        ...
+      ],
+      "service_number_by_state": {"Ok":10,"Warning":5, "Critical":2, "Unknown": 3}
     }
 
 ## GET /hosts/groups
