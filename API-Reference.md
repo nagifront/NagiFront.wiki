@@ -6,6 +6,7 @@
 * GET /hosts
 * GET /hosts/overall
 * GET /hosts/services
+* GET /hosts/comments
 * GET /hosts/groups
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/groups/hosts-state
