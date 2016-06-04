@@ -104,6 +104,30 @@ None
       ],
       "state_number": {"Ok": 10,"Warning": 5, "Critical": 2, "Unknown": 3}
     }
+## GET /hosts/comments   
+※ TODO   
+특정 호스트의 코멘트들에 대한 정보를 최신순으로 받아온다.   
+host_id가 안 주어질 경우 모든 호스트의 코멘트들에 대한 정보를 받아온다.    
+### parameter
+| name | description | example |
+|---|---|---|
+| host_id | 호스트 오브젝트 아이디 | `192` |
+### return value (json)
+| name | description | example |
+|---|---|---|
+| comments | 이 호스트에 달린 코멘트들의 정보 리스트(state 오름차순으로 정렬)  | `[{코멘트 1}, {코멘트 2}, ...]`|
+#### example
+    {
+      "comments": [
+        { 
+            "contents": "Notifications for ...", 
+            "time": "2016-06-03T14:14:00Z", 
+            "author": "(Nagios Process)", 
+            "host_name": "uriel",
+        },
+        ...
+      ]
+    }
 
 ## GET /hosts/groups
 그룹의 정보 반환  
