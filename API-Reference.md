@@ -75,8 +75,8 @@ None
     }
 
 ## GET /hosts/services   
-※ TODO   
 호스트의 서비스들에 대한 정보를 받아온다.   
+이 API는 반드시 파라미터로 host_id를 주어야만 그 호스트의 정보를 반환하고, 아니면 빈 dict를 반환한다.
 서비스 상태 정보는 NagiosServicestatus 테이블의 행(row)들로 이루어져 있다.    
 (예외적으로 display_name은 NagiosServices 테이블로부터 가져온다.)    
 ### parameter
