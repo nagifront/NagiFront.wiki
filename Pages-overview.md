@@ -92,6 +92,7 @@ host status total, 문제 발생 호스트 등 대쉬보드에서 볼 수 있는
   - 각 widget 재활용 할 거니까 위젯 스스로 잘 API 써서 보여주도록 하면 될 듯
 
 ## 호스트 검색
+![호스트 검색 디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/060fc8a5ba45b95a2c364fe7ee14190e/%ED%98%B8%EC%8A%A4%ED%8A%B8_%EA%B2%80%EC%83%89.jpg)
 ###동작
 커맨드 위젯: 각 호스트 커맨드 아이콘을 눌러서 설정 가능
 ###위젯
