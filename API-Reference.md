@@ -326,7 +326,7 @@ None
     }
 
 ## GET /configuration/comments
-모든 호스트에 달린 코멘트 정보를 최신 순서로 가져온다 (내림차순)
+모든 호스트 및 서비스에 달린 코멘트 정보를 최신 순서로 가져온다 (내림차순)
 
 '코멘트 현황' 위젯이 사용
 ### parameter
@@ -335,7 +335,23 @@ None
 #### example
     {
         "comments": [
-          { "contents": "Notifications for ...", "time": "2016-06-03T14:14:00Z", "author": "(Nagios Process)", "host_name": "uriel"},
+          {
+            "comment_type": "host" 
+            "contents": "Notifications for ...", 
+            "time": "2016-06-03T14:14:00Z", 
+            "author": "(Nagios Process)", 
+            "host_name": "uriel",
+            "service_name": null
+          },
+          {
+            "comment_type": "service",
+            "contents": "...", 
+            "time": "2016-06-03T14:14:00Z", 
+            "author": "nagiosadmin", 
+            "host_name": "uriel",
+            "service_name": "Disk Space"
+          },
+          ...
         ]
     }
 
