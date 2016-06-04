@@ -72,7 +72,7 @@ None
       "critical": 8
     }
 
-## GET /hosts/groups
+## GET /hosts/services
 
 ### parameter
 | name | description | example |
