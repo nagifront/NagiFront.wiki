@@ -73,11 +73,11 @@ None
     }
 
 ## GET /hosts/services
-
+// TODO
 ### parameter
 | name | description | example |
 |---|---|---|
-| host_id | 호스트 오브젝트 아이디 | `189` |
+| host_id | 호스트 오브젝트 아이디 | `192` |
 ### return value (json)
 | name | description | example |
 |---|---|---|
