@@ -13,10 +13,12 @@
 * GET /hosts/groups/trouble-trend
 * GET /hosts/groups/trouble-hosts
 * GET /hosts/groups/check-schedules
+* GET /hosts/groups/ids
 * GET /hosts/:id/trend
 * GET /hosts/status
 * GET /hosts/state-change
 * GET /hosts/parent-information
+* GET /hosts/ids
 * GET /configuration/scheduled-downtime
 * GET /configuration/comments
 
@@ -268,6 +270,23 @@ None
         ...(시간 역순으로 정렬된 상태) ],
     }
 
+## GET /hosts/groups/ids
+호스트그룹 아이디 리스트 반환  
+{그룹 이름: 그룹 아이디} 형식으로 반환  
+'대시보드' 페이지가 설정 변경할 때 사용
+### parameter
+None
+### return value (json)
+#### example
+    {
+      "ids": {
+        "WaffleStudio": 189,
+        "SSH servers": 188,
+        "HTTP servers": 187,
+        "All Servers": 185
+      }
+    }
+
 ## GET /hosts/status
 파라미터로 host_id를 줄 경우 해당하는 호스트의 상태를 반환  
 파라미터가 없으면 전체 호스트의 상태를 반환  
@@ -333,6 +352,26 @@ None
         { "parent_host_object_id": null, "host_object_id": 190, "alias": "Waffle Wifi" },
         ...
       ],
+    }
+
+## GET /hosts/ids
+호스트 아이디 리스트 반환  
+{호스트 이름: 호스트 아이디} 형식으로 반환  
+'대시보드' 페이지가 설정 변경할 때 사용
+### parameter
+None
+### return value (json)
+#### example
+    {
+      "ids": {
+        "WaffleStudio Linode": 4, 
+        "uriel": 2, 
+        "WaffleStudio Choco": 193, 
+        "WaffleStudio Dev.": 200, 
+        "RevreServeR": 192, 
+        "localhost": 1, 
+        "Waffle Wifi": 190
+      }
     }
 
 ## GET /configuration/scheduled-downtime
