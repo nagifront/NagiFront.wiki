@@ -147,6 +147,7 @@ host commands: nagios에 있는 커맨드들
 ### 동적 자원
 각각의 레포트가 원하는 정보를 받아와야 함
 #### Trend
+![통계-Trend 디자인](https://trello-attachments.s3.amazonaws.com/571c42b1a2a2025acd8a66a6/1322x818/73be011534d0a5885be1316e4853554d/trend.jpg)
 ##### 필요한 정보
 시간 별 호스트의 상태
 ##### 동작
