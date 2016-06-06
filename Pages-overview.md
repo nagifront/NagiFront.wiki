@@ -196,8 +196,19 @@ up, down, unreachable 세가지 막대바가 있고 해당하는 날짜에 해�
 ##### 필요한 정보
 
 ##### 동작
-host / host group / service / service group / contact / contact group / time period / command에 대한
+host / host group / service / contact / contact group / time period / command에 대한  
 configuration을 보여준다. 상단의 편집 버튼을 눌러서 configuration을 수정할 수 있다.
+
+##### Used APIs
+- GET /hosts/configurations
+  - host들의 config 정보 반환
+- GET /hosts/groups/configurations
+- GET /hosts/services/configurations
+- GET /configurations/contacts
+- GET /configurations/contactgroups
+- GET /configurations/timeperiods
+- GET /configurations/commands
+
 #### comments
 ##### 필요한 정보
 대쉬보드 위젯 그대로
