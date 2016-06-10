@@ -21,6 +21,13 @@
 * GET /hosts/ids
 * GET /configuration/scheduled-downtime
 * GET /configuration/comments
+* GET /configuration/hosts
+* GET /configuration/hostgroups
+* GET /configuration/services
+* GET /configuration/contacts
+* GET /configuration/contactgroups
+* GET /configuration/timeperiods
+* GET /configuration/commands
 
 ## GET /dashboard
 shows dashboard page
