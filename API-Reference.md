@@ -5,9 +5,12 @@
 * POST /login
 * GET /hosts
 * GET /hosts/overall
+* GET /hosts/configurations
 * GET /hosts/services
+* GET /hosts/services/configurations
 * GET /hosts/comments
 * GET /hosts/groups
+* GET /hosts/groups/configurations
 * GET /hosts/groups/service-number-by-state
 * GET /hosts/groups/hosts-state
 * GET /hosts/groups/trouble-trend
@@ -21,9 +24,6 @@
 * GET /hosts/ids
 * GET /configuration/scheduled-downtime
 * GET /configuration/comments
-* GET /configuration/hosts
-* GET /configuration/hostgroups
-* GET /configuration/services
 * GET /configuration/contacts
 * GET /configuration/contactgroups
 * GET /configuration/timeperiods
