@@ -426,6 +426,27 @@ None
         ]
     }
 
+## GET /hosts/configurations
+모든 host들의 configuration 정보를 가져온다.  
+### parameter
+| name | description | example |
+|---|---|---|
+### return value (type)
+| name | description | example |
+| configurations | 모든 호스트의 각 configuration들을 담은 리스트 | `[{host configuration 1}, {host configuration 2}, ...]`
+
+#### example
+    {
+        "configurations": [
+          {
+            ...
+          },
+          {
+            ...
+          },
+          ...
+        ]
+    }
 ## Method URL
 brief
 ### parameter
