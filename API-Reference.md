@@ -428,6 +428,7 @@ None
 
 ## GET /hosts/configurations
 모든 host들의 configuration 정보를 가져온다.  
+각 configuration 정보의 구조는 아래 예시와 DB의 nagios_hosts 테이블을 참고할 것.
 ### parameter
 | name | description | example |
 |---|---|---|
@@ -437,8 +438,18 @@ None
 
 #### example
     {
-        "configurations": [
+        "host_configurations": [
           {
+            "alias": "RevreserveR",
+            "display_name": "revre",
+            "address": "175.197.23.22",
+            "parent_host": null,
+            "max_check_attempts": 10,
+            "check_interval": 5.0,
+            "retry_interval": 1.0,
+            "check_period": "24 Hours A Day, 7 Days A Week",
+            "notification_period": "24 Hours A Day, 7 Days A Week",
+            "contact_group": "Nagios Administrators",
             ...
           },
           {
@@ -447,6 +458,7 @@ None
           ...
         ]
     }
+
 ## Method URL
 brief
 ### parameter
